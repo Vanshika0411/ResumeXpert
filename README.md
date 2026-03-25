@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 ResumeXpert – AI-Powered Resume Enhancer
 
-## Getting Started
+ResumeXpert is a modern AI-powered web application that helps users improve their resumes by providing actionable, structured, and ATS-friendly suggestions.
 
-First, run the development server:
+Built with a focus on simplicity, usability, and real-world impact, this tool allows users to instantly analyze and enhance their resumes using AI.
+
+---
+
+## 🌐 Live Demo
+
+👉https://resume-xpert-red.vercel.app/
+
+## 📂 GitHub Repository
+
+👉 https://github.com/Vanshika0411/ResumeXpert
+
+---
+
+## ✨ Features
+
+* 📝 **Resume Input**
+
+  * Paste your resume content directly into the app
+  * (Optional) Upload resume files (if implemented)
+
+* 🤖 **AI-Powered Suggestions**
+
+  * Get intelligent suggestions to improve:
+
+    * Language & grammar
+    * Structure & formatting
+    * Impact & clarity
+    * ATS (Applicant Tracking System) compatibility
+
+* 📊 **Section-wise Feedback**
+
+  * Suggestions organized by:
+
+    * Summary
+    * Experience
+    * Skills
+    * Formatting
+
+* 📱 **Responsive UI**
+
+  * Clean and modern design
+  * Works smoothly on desktop & mobile
+
+* ⚡ **Fast & Real-Time Analysis**
+
+  * Instant feedback using AI APIs
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** Next.js (App Router), Tailwind CSS
+* **Backend:** API Routes (Next.js)
+* **AI Integration:** (e.g., Google Gemini / OpenAI / Groq API)
+* **Deployment:** Vercel
+
+---
+
+## 🧠 How It Works
+
+1. User enters or uploads resume content
+2. The app sends the data to an AI API
+3. AI analyzes the resume
+4. Suggestions are generated and displayed in structured format
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/ResumeXpert.git
+```
+
+2. Navigate to project folder:
+
+```bash
+cd ResumeXpert
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Create a `.env.local` file and add your API key:
+
+```env
+API_KEY=your_api_key_here
+```
+
+5. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+6. Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🔐 Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Make sure to add the following:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* `API_KEY` – Your AI API key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+⚠️ Never expose your API key in public repositories.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Key Highlights
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Clean and modular code structure
+* Real-world problem solving (resume optimization)
+* AI integration with meaningful output
+* Fully deployed and production-ready
+
+---
+
+## 🚀 Future Improvements
+
+* 📄 PDF upload & parsing
+* 📊 ATS score generation
+* 🔄 Before/After comparison
+* 📥 Download enhanced resume
+
+---
+
+
